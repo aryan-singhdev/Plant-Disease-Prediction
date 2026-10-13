@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #193b2a;
+    background: #f3f8f1;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    border-bottom: 1px solid #e3ecdf;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #246b3d;
+    text-decoration: none;
+}
+
+.status {
+    color: #587260;
+    font-size: 14px;
+}
+
+.container {
+    width: min(900px, 90%);
+    margin: 65px auto 30px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #39824b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 58px);
+    line-height: 1.12;
+    margin: 18px 0;
+}
+
+.subtitle {
+    color: #66786a;
+    line-height: 1.7;
+}
+
+.upload-card {
+    max-width: 570px;
+    margin: 38px auto;
+    padding: 38px 25px;
+    background: white;
+    border: 1px solid #dfeade;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px #193b2a0b;
+}
+
+.upload-icon {
+    font-size: 42px;
+}
+
+.upload-card h2 {
+    margin-bottom: 10px;
+}
+
+.upload-card p {
+    color: #718073;
+    line-height: 1.6;
+}
+
+.upload-button,
+#analyze-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 9px;
+    background: #287644;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#analyze-button:disabled {
+    background: #a8b7aa;
+    cursor: not-allowed;
+}
+
+#preview-container {
+    margin-top: 24px;
+}
+
+#image-preview {
+    display: block;
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+#file-name {
+    overflow-wrap: anywhere;
+}
+
+#message {
+    font-size: 13px;
+}
+
+.disclaimer {
+    color: #718073;
+    font-size: 12px;
+}
+
+@media (max-width: 520px) {
+    .navbar {
+        padding: 18px 5%;
+        gap: 10px;
+    }
+
+    .status {
+        font-size: 11px;
+    }
+
+    .container {
+        margin-top: 40px;
+    }
+
+    .upload-card {
+        padding: 28px 18px;
+    }
+}
