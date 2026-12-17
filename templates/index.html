@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare AI | Disease Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="navbar">
+        <a class="logo" href="/">🌿 PlantCare AI</a>
+        <span class="status">AI Plant Health Assistant</span>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <p class="eyebrow">SMART AGRICULTURE</p>
+            <h1>Detect Plant Diseases<br>with AI</h1>
+            <p class="subtitle">
+                Upload a plant leaf image to begin your plant health analysis.
+            </p>
+        </section>
+
+        <section class="upload-card">
+            <div class="upload-icon">🌱</div>
+            <h2>Upload a leaf image</h2>
+            <p>Choose a clear image of a plant leaf from your device.</p>
+
+            <label class="upload-button" for="leaf-image">
+                Choose Image
+            </label>
+            <input id="leaf-image" type="file" accept="image/*" hidden>
+
+            <div id="preview-container" hidden>
+                <img id="image-preview" alt="Selected plant leaf preview">
+                <p id="file-name"></p>
+            </div>
+
+            <button id="analyze-button" disabled>
+                Analyze Plant
+            </button>
+
+
+            <div id="prediction-result" aria-live="polite" hidden>
+    <h3>Plant Health Analysis</h3>
+    <p id="predicted-disease"></p>
+    <p id="prediction-confidence"></p>
+    <div id="alternative-predictions"></div>
+</div>
+        </section>
+
+        <p class="disclaimer">
+            Predictions are estimates and should not replace expert agricultural advice.
+        </p>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
